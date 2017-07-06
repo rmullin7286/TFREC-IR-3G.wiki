@@ -1,0 +1,1 @@
+2017 Ryan Mullin - Washington State University Tree Fruit Research Center
